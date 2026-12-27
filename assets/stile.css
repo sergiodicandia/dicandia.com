@@ -81,3 +81,5 @@ footer{background:var(--gr);text-align:center;font-size:15px;padding-block:28px;
 .hero .txt>*,.cima>*{animation:entra .8s both}.hero .txt>:nth-child(1){animation-delay:.5s}.hero .txt>:nth-child(2){animation-delay:.75s}.hero .txt>:nth-child(3){animation-delay:1s}.hero .txt>:nth-child(4){animation-delay:1.25s}.cima>:nth-child(1){animation-delay:.3s}.cima>:nth-child(2){animation-delay:.55s}
 .js .fx{opacity:0;transform:translateY(46px) scale(.96)}.js .fx.su{opacity:1;transform:none;transition:opacity .7s var(--d,0s),transform .7s var(--d,0s) cubic-bezier(.2,.7,.2,1)}
 .fx.su .macchia,.fx.su>.ic{animation:pop .7s calc(var(--d,0s) + .25s) both}@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.12)}100%{transform:none}}}
+/* a capo solo su schermi larghi: <br class="pc"> */
+@media(max-width:899px){.pc{display:none}}
