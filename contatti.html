@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Contatti | Sergio Dicandia, consulente ICT a Milano</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Scrivi o chiama Sergio Dicandia, consulente ICT a Milano e provincia: sergio@dicandia.com o telefono.">
+<link rel="canonical" href="https://www.dicandia.com/contatti.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:url" content="https://www.dicandia.com/contatti.html"><meta property="og:title" content="Contatti | Sergio Dicandia, consulente ICT a Milano"><meta property="og:description" content="Scrivi o chiama Sergio Dicandia, consulente ICT a Milano e provincia: sergio@dicandia.com o telefono."><meta property="og:image" content="https://www.dicandia.com/assets/sergio-dicandia.jpg">
+<link rel="stylesheet" href="assets/stile.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://www.dicandia.com/#sergio","name":"Sergio Dicandia","jobTitle":"Consulente ICT","url":"https://www.dicandia.com/","email":"mailto:sergio@dicandia.com","sameAs":["https://www.linkedin.com/in/sdicandia"],"knowsAbout":["Protezione dei dati","Continuità operativa","Sicurezza informatica","Gestione ed efficienza IT","Gestione di identità e accessi","Backup","Microsoft 365","Google Workspace","Formazione sulla sicurezza informatica","Linux"]},
+{"@type":"ProfessionalService","@id":"https://www.dicandia.com/#attivita","name":"Dicandia","url":"https://www.dicandia.com/","founder":{"@id":"https://www.dicandia.com/#sergio"},"foundingDate":"2016","vatID":"IT09855690963","email":"sergio@dicandia.com","description":"Consulenza ICT per aziende e studi professionali da 10 a 50 persone senza un IT interno: verifica iniziale, protezione di dati, accessi e backup, gestione efficiente nel tempo.","areaServed":{"@type":"AdministrativeArea","name":"Città metropolitana di Milano"}}
+]}
+</script>
+</head><body>
+<header><div class="in"><a class="nome" href="index.html">Sergio Dicandia</a><nav aria-label="Pagine"><a href="come-lavoro.html">Come lavoro</a><a href="formazione.html">Formazione</a><a href="chi-sono.html">Chi sono</a><a href="contatti.html" aria-current=page>Contatti</a></nav></div><img class="filo" src="assets/logo.svg" width="1584" height="262" alt=""></header>
+
+<!-- TESTI DELLA PAGINA: si modificano da qui in giù. Grassetto: <strong>parole</strong> -->
+<main>
+<div class="in apre"><h1>Raccontami cosa funziona e cosa no</h1>
+<p>In mezz’ora capiamo se posso esserti utile.</p>
+</div>
+<section class="verde">
+<div class="in"><ul class="rec">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 7l9 6.5L21 7"/></svg><a href="mailto:sergio@dicandia.com">sergio@dicandia.com</a></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h3l1.6 4.6-2.2 1.7a13 13 0 0 0 5.8 5.8l1.7-2.2L21 14.500v3A3.200 3.200 0 0 1 17.700 21 15.500 15.500 0 0 1 3 6.300 3.200 3.200 0 0 1 6.500 3z"/></svg><button type="button" id="mostra-telefono">Mostra il numero di telefono</button></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.500v.1M12 17v-6M12 13.500a2.200 2.200 0 0 1 4.500 0V17"/></svg><a href="https://www.linkedin.com/in/sdicandia">LinkedIn</a></li>
+</ul><p>Lavoro a Milano e provincia. Vengo io da te.</p>
+</div>
+</section>
+</main>
+<footer><div class="in"><p>Sergio Dicandia, consulente ICT. Milano e provincia. P.IVA 09855690963</p></div></footer>
+<script>{
+// il numero non e' scritto nella pagina: si ricompone solo al clic
+const b=document.getElementById('mostra-telefono');
+if(b)b.addEventListener('click',()=>{const n=[...atob('Njg4IDU2IDY3IDk0Mw==')].reverse().join(''),a=document.createElement('a');a.href='tel:+39'+n.replaceAll(' ','');a.textContent=n;b.replaceWith(a);a.focus()});
+}</script>
+</body></html>
