@@ -23,7 +23,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--v);color:var(--n)}
 .apre p{font-size:clamp(19px,1.8vw,21px)}
 .az{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:6px}
 .bt{background:var(--v);color:var(--n);font-weight:600;text-decoration:none;padding:13px 26px;border-radius:999px}
-.bt:hover{background:#c5de5c}
+.bt:hover{background:#c5de5c}.bianco{background:#fff}.bianco:hover{background:var(--vc)}
 section{padding-block:clamp(44px,6vw,76px)}
 section .in{display:grid;gap:28px}
 .verde{background:var(--v);color:var(--n)}.verde a{color:var(--n)}.chiaro{background:var(--vc)}
@@ -53,4 +53,5 @@ strong{color:var(--n)}
 .rec li{display:flex;align-items:center;gap:14px}.rec svg{flex:none;width:30px;height:30px;fill:none;stroke:var(--n);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .voci{gap:0}.voci div{border-top:2px solid var(--v);padding-block:16px;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.voci dt{font:700 20px/1.35 Merriweather,Georgia,serif}
 @media(max-width:600px){.voci div{grid-template-columns:minmax(0,1fr)}}
+footer p{max-width:none}
 footer{border-top:1px solid #ddd;padding-block:26px;font-size:16px}
