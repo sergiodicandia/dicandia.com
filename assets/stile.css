@@ -4,17 +4,18 @@
 @font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:swap;src:url(source-sans-3-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;font-display:swap;src:url(source-sans-3-latin-600-normal.woff2) format('woff2')}
 *{box-sizing:border-box;min-width:0}
-:root{color-scheme:light;--v:#b4d043;--vs:#55700f;--t:#45505b;--n:#272829;--gr:#f7f8f9;--b:0px;--w:calc(100vw - var(--b));--fh:max(120px,calc(var(--w)*.1654));--ft:10px}
+:root{color-scheme:light;--v:#b4d043;--vs:#55700f;--t:#45505b;--n:#272829;--gr:#f7f8f9;--b:0px;--w:calc(100vw - var(--b));--fh:max(120px,calc(var(--w)*.1654));--ph:max(284px,calc(var(--w)*.44));--top:max(0px,calc(var(--ph)*.25 - var(--fh)*.585));--ft:10px}
 @media(min-width:900px){:root{--b:104px;--ft:clamp(28px,2.800vw,48px)}}
+@media(min-width:1100px){:root{--ph:max(calc(var(--w)*.504),550px);--ft:var(--top)}}
 html{background:#fff;scroll-padding-top:20px}
-body{margin:0;position:relative;background:#fff;color:var(--n);font:400 18px/1.65 'Source Sans 3','Segoe UI',Arial,sans-serif;overflow-x:clip}
+body{margin:0;position:relative;display:flow-root;background:#fff;color:var(--n);font:400 18px/1.65 'Source Sans 3','Segoe UI',Arial,sans-serif;overflow-x:clip}
 .in{max-width:1100px;margin:auto;padding-inline:max(4vw,20px)}
 h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--t);line-height:1.2;margin:0;text-wrap:balance}
 p{margin:0;max-width:66ch;text-wrap:pretty}a{color:var(--vs);text-underline-offset:4px}
 :focus-visible{outline:3px solid var(--n);outline-offset:3px}
 .ic{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .firma{color:var(--t);text-decoration:none;line-height:1.3}.firma b{font:400 23px/1.3 Merriweather,Georgia,serif;color:var(--n)}
-@media(min-width:900px){.firma{position:absolute;right:max(4vw,20px);top:26px;text-align:right}.firma b{display:block;font-size:25px}.firma.home{display:none}}
+@media(min-width:900px){.firma{position:absolute;z-index:1;left:calc(var(--b) + var(--w)*.19);top:var(--ft);font-size:clamp(16px,1.45vw,23px)}.firma.home{top:var(--top)}.firma b{display:block;font-size:clamp(23px,2.1vw,34px);line-height:1.2;margin-top:-.04em}}
 @media(max-width:899px){.firma{display:flex;align-items:baseline;gap:10px;padding:14px 20px 0}.firma b{font-size:21px}}
 /* menu laterale */
 .menu{position:fixed;z-index:9;background:#fff}
@@ -26,7 +27,7 @@ p{margin:0;max-width:66ch;text-wrap:pretty}a{color:var(--vs);text-underline-offs
 @media(min-width:900px){body{padding-left:var(--b)}.menu{inset:0 auto 0 0;width:var(--b);display:flex;flex-direction:column;justify-content:center;gap:16px;overflow-y:auto}}
 @media(max-width:899px){.menu{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;max-width:420px;gap:0 8px;padding:4px 20px 0}.menu a{display:block;font-size:16px;padding:8px 0;border-bottom:3px solid transparent}.menu a .ic{display:none}.menu a:first-child{display:none}.menu a[aria-current]:not(:first-child){border-color:var(--v)}}
 /* testata della home */
-.hero{position:relative;--ph:max(284px,calc(var(--w)*.44));--top:max(0px,calc(var(--ph)*.25 - var(--fh)*.585))}
+.hero{position:relative}
 .hero .filo{position:absolute;left:0;top:var(--top);margin:0}
 .ritratto{position:absolute;right:0;top:0;height:var(--ph);width:auto;display:block}
 .hero .txt{display:grid;gap:18px}
@@ -36,7 +37,7 @@ p{margin:0;max-width:66ch;text-wrap:pretty}a{color:var(--vs);text-underline-offs
 .bt{background:var(--v);color:var(--n);font-weight:600;text-decoration:none;padding:13px 28px;border-radius:999px;transition:background .25s}.bt:hover{background:#c5de5c}
 .bianco{background:#fff}.bianco:hover{background:#f1f6da}
 .hero .txt{position:relative;padding:calc(var(--ph) + 26px) max(4vw,20px) 44px}
-@media(min-width:1100px){.hero{--ph:max(calc(var(--w)*.504),550px);display:grid;align-items:center;min-height:var(--ph)}
+@media(min-width:1100px){.hero{display:grid;align-items:center;min-height:var(--ph)}
 .hero .txt{width:52%;padding:calc(var(--top) + var(--fh) + 14px) 0 28px clamp(28px,6vw,120px);gap:14px}.hero p{font-size:clamp(16px,1.300vw,20px)}}
 /* testata delle altre pagine */
 .filo{display:block;margin-top:var(--ft);width:100%;height:var(--fh);object-fit:cover;object-position:left top}
